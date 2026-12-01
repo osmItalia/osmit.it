@@ -18,7 +18,10 @@ export default {
     osmItalyDescription: `
         <p>La comunità italiana è particolarmente attiva non soltanto nel mantenere la mappa di OpenStreetMap aggiornata, ma anche nell'organizzare eventi di formazione, divulgazione e condivisione.<br/>
         Ogni anno durante il <a href="https://wiki.openstreetmap.org/wiki/IT:OSMit">FOSS4G-IT</a> la comunità italiana si riunisce. La conferenza riunisce tutte le comunità italiane del software geografico libero e dei dati geografici aperti, all'interno del programma un’intera giornata è dedicata ad OpenStreetMap.</p>
+    `,
+    wmitDescription: `
         <p><a href="https://www.wikimedia.it/">Wikimedia Italia</a> dal 2016 è il capitolo italiano della <a href="https://wiki.osmfoundation.org/wiki/Main_Page">OpenStreetMap Foundation</a>. Wikimedia Italia supporta - ma non controlla - il progetto OpenStreetMap, incoraggiando la crescita, lo sviluppo e la distribuzione di dati geospaziali liberi usabili e condivisibili da chiunque.</p>
+        <p>Alcuni soci di Wikimedia Italia promuovono e sostengono iniziative a favore di OpenStreetMap nel ruolo di coordinatori regionali. Se vuoi condividere i tuoi dati o hai bisogno di supporto su OpenStreetMap puoi trovare il coordinatore più vicino e contattarlo sulla <a href="https://wiki.wikimedia.it/wiki/Coordinatori">wiki di Wikimedia Italia</a>.</p>
     `,
     // Text to be used when the banner is not used
     // È possibile sostenere le attività dei volontari di OpenStreetMap in Italia <a href="https://cinquepermille.wikimedia.it/?mtm_campaign=OSM">destinando il 5 per mille a Wikimedia Italia</a>. Scrivi il codice fiscale 94039910156 nella dichiarazione dei redditi.
