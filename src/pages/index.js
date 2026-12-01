@@ -117,7 +117,6 @@ const IndexPage = ({ data }) => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-5">
             <div className="prose lg:prose-lg max-w-full">
               <HTMLRenderer html={config.osmItalyDescription} />
-              <HTMLRenderer html={config.wmitDescription} />
             </div>
             <StaticImage 
               src="../images/community.jpeg" 
@@ -125,6 +124,9 @@ const IndexPage = ({ data }) => {
               className=""
               placeholder="blurred"
             />
+          </div>
+          <div className="prose lg:prose-lg max-w-full">
+            <HTMLRenderer html={config.wmitDescription} />
           </div>
           
         </section>
