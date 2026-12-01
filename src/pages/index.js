@@ -119,11 +119,14 @@ const IndexPage = ({ data }) => {
               <HTMLRenderer html={config.osmItalyDescription} />
             </div>
             <StaticImage 
-              src="../images/image.jpeg" 
+              src="../images/community.jpeg" 
               layout="fullWidth" 
               className=""
               placeholder="blurred"
             />
+          </div>
+          <div className="prose lg:prose-lg max-w-full">
+            <HTMLRenderer html={config.wmitDescription} />
           </div>
           
         </section>
